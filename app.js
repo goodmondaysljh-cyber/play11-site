@@ -16,8 +16,8 @@ window.addEventListener('appinstalled', () => {
 
 const GAMES = [
   {id:'word',icon:'🎙️',title:'끝말잇기 배틀',desc:'마이크로 받아쓰기 · 제한시간 배틀',tag:'VOICE / 1–5'},
-  {id:'tetris',icon:'🧱',title:'블록 퍼즐 테트리스',desc:'원터치 조작 · 쌓고 지우기',tag:'ARCADE / 1–5'},
-  {id:'rhythm',icon:'🎵',title:'비트팡팡',desc:'4라인 박자 맞추기 · 콤보',tag:'MUSIC / 1–5'},
+  {id:'tetris',icon:'🧱',title:'블록 퍼즐 대작전',desc:'원터치 조작 · 쌓고 지우기',tag:'ARCADE / 1–5'},
+  {id:'rhythm',icon:'🎵',title:'두근두근 박자 맞추기',desc:'4라인 박자 맞추기 · 콤보',tag:'MUSIC / 1–5'},
   {id:'brick',icon:'🎾',title:'벽돌깨기 대모험',desc:'드래그 패들 · 공의 궤적',tag:'ACTION / 1–5'},
   {id:'capital',icon:'🌍',title:'수도로 국가 맞추기',desc:'60개국 대륙별 지리 퀴즈',tag:'QUIZ / 1–5'},
   {id:'flag',icon:'🚩',title:'국기 보고 나라 찾기',desc:'60개국 플래그 퀴즈',tag:'QUIZ / 1–5'},
