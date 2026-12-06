@@ -11,7 +11,7 @@ window.addEventListener('beforeinstallprompt', event => {
 });
 window.addEventListener('appinstalled', () => {
   deferredInstallPrompt = null;
-  toast('PLAY11이 홈 화면에 설치됐어요.');
+  toast('미니게임이 홈 화면에 설치됐어요.');
 });
 
 const GAMES = [

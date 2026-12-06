@@ -1,6 +1,6 @@
 {
-  "name": "PLAY11 · 미니게임 아케이드",
-  "short_name": "PLAY11",
+  "name": "미니게임 아케이드",
+  "short_name": "미니게임",
   "description": "16종 미니게임을 스마트폰에서 바로 즐기는 모바일 아케이드",
   "start_url": "./",
   "scope": "./",
