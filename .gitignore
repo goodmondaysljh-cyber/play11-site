@@ -1,0 +1,30 @@
+# ── 민감정보·로컬 파일 차단 (2026-12-19 보안 점검) ──
+# 환경 변수·비밀값
+.env
+.env.*
+*.env
+secrets/
+secret/
+.secret/
+# Firebase / Google 서비스 계정 키
+*serviceAccount*.json
+*service-account*.json
+firebase-adminsdk*.json
+*-firebase-adminsdk-*.json
+firebase_auth.json
+secure_vault_firebase.json
+# 인증서·키 파일
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+# 비밀번호·토큰 메모
+*password*.txt
+*token*.txt
+# 로컬 도구·캐시
+.firebase/
+node_modules/
+__pycache__/
+.DS_Store
+Thumbs.db
